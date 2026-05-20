@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop</title>
+	<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+   
+<body>
+   <div class="top-bar">
+		<Span>Free shipping on orders over P1000 &nbsp;.&nbsp;T-shirt @ P280</span>
+			<a href="contact.html#feedback">FeedBack</a>
+	</div>
+<header>
+		<nav class="nav-inner">
+			<a href="index.html" class="logo-area">
+				<img src="images/cloud_cipher_logo.svg" alt="Cloud Cipher logo" class="logo-img">
+			</a>
+			<button class="hamburger" onclick="toggleMenu()" id="hamburger">
+				<span></span>
+				<span></span>
+				<span></span>
+			</button>
+            <div class="nav-links" id="nav-links"> 
+				<ul>       
+		        <li><a href="index.html" class="active">Home</a></li>
+		         <li><a href="shop.html">Shop/Product</a></li>
+		         <li><a href="about.html">About</a></li>
+		         <li><a href="contact.html">Contact</a></li>
+		         <li><a href="FAQ.html">FAQ</a></li>
+			    </ul>   
+			</div>
+			<div class="nav-actions">
+			    <div class="nav-icons">
+                    <button class="icon-btn" title="cart" onclick="toggleCart()">
+				       <i class="fa fa-shopping-cart"></i>
+					   <span class="cart-badge" id="cart-badge" style="display: none;">0</span>
+					</button>
+					
+			    </div>
+			    
+			</div>
+        </nav>
+	</header>
+
+    <section>
+        <h2 style=" text-align: center;">Our Clothing Products</h2>
+        <div class="category-grid">
+            <a href="#" class="category-card" onclick="event.preventDefault();openQuickView('Orange Hoodie',250,'images/shop/cloudcipher10.jpg')">
+               <img src="images/Shop/cloudcipher10.jpg" alt=" Orange-Hoodie">
+               <span class="category-label">Orange Hoodie</span>
+            </a>
+
+            <a href="#" class="category-card" onclick="event.preventDefault();openQuickView('One Colour Tee',200,'images/shop/cloudcipher3.jpg')">
+               <img src="images/Shop/cloudcipher3.jpg" alt="One-Colour Tee">
+               <span class="category-label">One Colour Design</span>
+            </a>
+            <a href="#" class=" category-card"  onclick="event.preventDefault(); openQuickView('Classic Tee', 210, 'images/Shop/cloudcipher5.jpg')">
+              <img src="images/Shop/cloudcipher5.jpg" alt="">
+               <span class="category-label">Classic Tee</span>
+            </a>
+
+            <a href="#" class="category-card" onclick="event.preventDefault(); openQuickView('Cloud Cipher Tee', 180, 'images/Shop/cloudcipher6.jpg')" >
+               <img src="images/Shop/cloudcipher6.jpg" alt="">
+                <span class="category-label">Cloud Cipher Tee</span>
+            </a>
+
+            <a href="#" class="category-card" onclick="event.preventDefault(); openQuickView('Signature Tee', 240, 'images/Shop/cloudcipher7.jpg')">
+                <img src="images/Shop/cloudcipher7.jpg" alt="">
+                 <span class="category-label">Signature Tee</span>
+            </a>
+
+            <a href="#" class="category-card" onclick="event.preventDefault(); openQuickView('Cloud Tee Vol.2', 240, 'images/Shop/cloudcipher8.jpg')" >
+                <img src="images/Shop/cloudcipher8.jpg" alt="">
+                <span class="category-label">Cloud Tee Vol.2</span>
+            </a>
+
+            <a href="#" class="category-card"  onclick="event.preventDefault(); openQuickView('Cloud Tee Vol.3', 290, 'images/Shop/cloudcipher9.jpg')" >
+                <img src="images/Shop/cloudcipher9.jpg" alt="">
+                <span class="category-label">Cloud Tee Vol.3</span>
+            </a>
+
+            <a href="#" class="category-card"  onclick="event.preventDefault(); openQuickView('Pink Hoodie', 350, 'images/Shop/cloudcipherpinkhoodiedesign.jpg')" >
+                <img src="images/Shop/cloudcipherpinkhoodiedesign.jpg" alt="">
+                <span class="category-label">Pink Hoodie</span>
+            </a>
+
+            <a href="#" class="category-card" onclick="event.preventDefault(); openQuickView('Cloud Cipher Shorts', 170, 'images/Shop/cloudciphershots.jpg')" >
+               <img src="images/Shop/cloudciphershots.jpg" alt="">
+               <span class="category-label">CC girls Shorts</span>
+            </a>
+
+            <a href="#" class="category-card" onclick="event.preventDefault(); openQuickView('Cubeyj Tee', 280, 'images/Shop/cloudciphercubeyj.jpg')" >
+                <img src="images/Shop/cloudciphercubeyj.jpg" alt="">
+                <span class="category-label">Cubeyj design</span>
+            </a>
+            <a href="#" class="category-card" onclick="event.preventDefault(); openQuickView('CC Vision Tee', 280, 'images/Shop/CloudcipherVision.jpg')">
+                <img src="images/Shop/CloudcipherVision.jpg" alt="">
+                <span class="category-label">CC Vision</span>
+            </a> 
+            <a href="#" class="category-card" onclick="event.preventDefault(); openQuickView('Wind Breaker', 450, 'images/Shop/windbreaker.jpg')">
+                <img src="images/Shop/windbreaker.jpg" alt="">
+                <span class="category-label">Wind breaker</span>
+            </a>
+            <a href="#" class="category-card" onclick="event.preventDefault(); openQuickView('Grey Tee', 180, 'images/Shop/greytee.jpg')">
+                <img src="images/Shop/greytee.jpg" alt="">
+                <span class="category-label">Grey tee</span>
+            </a>
+            <a href="#" class="category-card" onclick="event.preventDefault(); openQuickView('Golf Tee', 205, 'images/Shop/golfteecloudcipher.jpg')">
+                <img src="images/Shop/golfteecloudcipher.jpg" alt="">
+                 <span class="category-label">Golf Tee</span>
+
+            </a>
+             <a href="#" class="category-card" onclick="event.preventDefault(); openQuickView('CC Shorts', 220, 'images/Shop/shortscloudcipher.jpg')">
+                <img src="images/Shop/shortscloudcipher.jpg" alt="">
+                <span class="category-label">CC boys Shorts</span>
+
+            </a>
+             <a href="#" class="category-card" onclick="event.preventDefault(); openQuickView('Hoodie Mockup', 350, 'images/hoodiemockup.png')">
+                <img src="images/hoodiemockup.png" alt="">
+                <span class="category-label">CC Hoodie</span>
+            </a>
+             <a href="#" class="category-card" onclick="event.preventDefault(); openQuickView('White Hoodie', 350, 'images/Shop/White_hood_mockup.png')" >
+                <img src="images/Shop/White_hood_mockup.png" alt="">
+                <span class="category-label">White Hoodie</span>
+
+            </a>
+             <a href="#" class="category-card" onclick="event.preventDefault(); openQuickView('Tracksuit Set', 650, 'images/Shop/Cloudciphertracksuitset.png')" >
+                <img src="images/Shop/Cloudciphertracksuitset.png" alt="">
+                <span class="category-label">Tracksuit Set</span>
+            </a>
+
+
+        </div>
+    
+   </section>
+<footer class="footer">
+        <div class="footer-container">
+           
+			<div class="footer-section">
+				<a href="https://www.facebook.com/cloudcipher" target="_blank"><i class="fa-brands fa-square-facebook fa-2xl" style="color: rgb(37, 73, 137);"></i></a>
+				<a href="https://wa.me/26773831380" target="_blank"><i class="fa-brands fa-square-whatsapp fa-2xl" style="color: rgb(43, 191, 52);"></i></a>
+				<a href="https://mail.google.com/mail/?view=cm&to=cloudcipher@gmail.com&su=Hello&body=Hi%20there" target="_blank"><i class="fa-regular fa-envelope fa-2xl" style="color: rgb(201, 8, 8);"></i></a>
+			</div> 
+			<div class="footer-section">
+                 <p>Kanye, Botswana</p>
+                 <p>Private Bag M345</p>
+                 <p> Plot NO. 53445</p>
+                <p>Street, Kgosing </p>
+			</div>
+
+           <div class="footer-section">
+                <a href="contact.html">Contact Us</a>
+                <a href="#">Terms and Conditions</a>
+                <a href="#">Privacy Policy</a> 
+                <a href="#">Help</a> 
+            </div> 
+           <div class="footer-section">
+              <h1>Sign In</h1>
+              <p>simply enter email below</p>
+              <input type="email" placeholder="Enter email">
+                <div class="footer-button">
+                  <button>Sign-In</button>
+                  <button>LogIn</button>
+                </div>
+			</div>
+        </div>
+		
+        <p style="text-align: center; margin-top: 20px;">© Cloud cipher |All rights reserved</p>
+    </footer>
+
+
+<div id="qv-overlay" onclick="if(event.target===this)closeQuickView() " style="display: none;position: fixed;inset: 0;background: rgba(0, 0, 0, 0.6);z-index: 9999; align-items: center;justify-content: center;">
+        <div style="background: #353232;border-radius: 12px;max-width: 560px;width: 90%;margin: auto;padding: 24px;position: relative;max-height: 90vh;overflow-y: auto;">
+		<button onclick="closeQuickView()" style="position:absolute;top:12px;right:16px;background:none;border:none;font-size:24px;cursor:pointer;color:#555;">&times;</button>
+             <div style="display: flex;gap: 20px;flex-wrap: wrap;">
+
+		<img id="qv-img" src="images/Product.jpeg" alt="Product" style="width: 200px;height: 220px;object-fit: cover;border-radius: 10px;flex-shrink: 0;">
+		<div style="display: flex;gap: 20px;flex-wrap: wrap;" class="qv-inner">
+		<h2 id="qv-name" style="font-size: 18px;margin-bottom: 6px;">Product Name</h2>
+		<p id="qv-price" style="font-size: 16px;color: #555;margin-bottom: 16px;"></p>
+		<p style="font-size: 16px;font-weight: 600;margin-bottom: 6px;">Size</p>
+		<div style="display: flex;gap: 8px;flex-wrap: wrap;margin-bottom: 14px;">
+			<button class="sz-btn" onclick="selectSize(this)">XS</button>
+			<button class="sz-btn" onclick="selectSize(this)">S</button>
+			<button class="sz-btn" onclick="selectSize(this)">M</button>
+			<button class="sz-btn" onclick="selectSize(this)">L</button>
+			<button class="sz-btn" onclick="selectSize(this)">XL</button>
+		</div>
+		<p style="font-size: 16px;font-weight: 600;margin-bottom:6px;"> colour</p>
+		<div style="display: flex;gap: 10px;flex-wrap: wrap;margin-bottom: 16px;">
+			<div class="cl-btn" onclick="selectColor(this)" data-color="Black" style="background: #111;"></div>
+			<div class="cl-btn" onclick="selectColor(this)" data-color="white" style="background: #fff;border: 2px solid #ccc;"></div>
+			<div class="cl-btn" onclick="selectColor(this)" data-color="Grey" style="background: #888;"></div>
+			<div class="cl-btn" onclick="selectColor(this)" data-color="Navy" style="background: #1a2f5a;"></div>
+			<div class="cl-btn" onclick="selectColor(this)" data-color="Green" style="background: #2d6a4f;"></div>
+			<div class="cl-btn" onclick="selectColor(this)" data-color="Red" style="background: red;"></div>
+
+		</div>
+		<p style="font-size: 13px; font-weight: 600; margin-bottom: 6px;"> Quantity</p>
+		<div style="display: flex; align-items: center; gap: 10px;margin-bottom: 18px;">
+			<button onclick="qvQty(-1)" style="width: 30px; height: 30px;border: 1px solid #ccc;border-radius: 6px; background: none;font-size: 18px; cursor: pointer;">-</button>
+			<span id="qv-qty" style="font-size: 15px;min-width: 20px;text-align: center;">1</span>
+			 <button onclick="qvQty(1)" style="width:30px;height:30px;border:1px solid #ccc;border-radius:6px;background:none;font-size:18px;cursor:pointer;">+</button>
+			 </div>
+			 <div id="qv-error" style="color: red;font-size: 12px; margin-bottom: 8px;min-height: 16px;"></div>
+			 <button onclick="addFromQuickView()" style="width: 100%;padding: 12px;background: #111;color: #fff;border: none;border-radius: 8px; font-size: 14px;cursor: pointer;">Add to cart</button>
+			 <div id="qv-success" style="color: green;font-size: 13px; text-align: center;margin-top: 8px;min-height: 18px;"></div>
+			 </div>
+		</div>
+ </div>
+	</div>
+
+
+    <div id="cart-overlay" onclick="if(event.target===this)toggleCart()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.45);z-index:9999;">
+        <div style="position:fixed;right:0;top:0;bottom:0;width:310px;background:#fff;display:flex;flex-direction:column;">
+
+    <!-- Header -->
+        <div style="padding:18px 18px 14px;border-bottom:1px solid #f0f0f0;display:flex;align-items:center;justify-content:space-between;flex-shrink:0;">
+            <span style="font-size:14px;font-weight:600;color:#111;letter-spacing:0.3px;">
+               My Cart <span id="cart-count" style="font-size:11px;color:#3c3c3c;font-weight:400;"></span>
+            </span>
+            <button onclick="toggleCart()" style="background:none;border:none;font-size:18px;cursor:pointer;color:#aaa;line-height:1;">&times;</button>
+        </div>
+
+    <!--Scrollable items only -->
+       <div id="cart-items" style="flex:1;overflow-y:auto;padding:0 18px;"></div>
+
+      <!--Footer locked to bottom-->
+            <div style="padding:16px 18px;border-top:1px solid #f0f0f0;flex-shrink:0;background:#fff;">
+              <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:4px;">
+              <span style="font-size:11px;color:#aaa;text-transform:uppercase;letter-spacing:0.5px;">Total</span>
+              <span id="cart-total" style="font-size:17px;font-weight:600;color:#111;">P0</span>
+            </div>
+            <p style="font-size:11px;color:#bbb;margin-bottom:14px;">Shipping calculated at checkout</p>
+              <button onclick="location.href='payment.html'" style="width:100%;padding:12px;background:#111;color:#fff;border:none;border-radius:8px;font-size:13px;cursor:pointer;letter-spacing:0.3px;">
+                Proceed to checkout
+              </button>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="javascrip.js"></script>
+</body>
+</html>

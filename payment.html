@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment process</title>
+        <link rel="stylesheet" href="style.css">
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="top-bar">
+		<Span>Free shipping on orders over P1000 &nbsp;.&nbsp;T-shirt @ P280</span>
+			<a href="contact.html#feedback">FeedBack</a>
+	</div>
+	<header>
+		<nav class="nav-inner">
+			<a href="index.html" class="logo-area">
+				<img src="images/logo.png" alt="Cloud Cipher Logo" class="logo-img">
+			</a>
+            <div class="nav-links">            
+		         <a href="index.html" class="active">Home</a>
+		         <a href="shop.html">Shop/Product</a>
+		         <a href="about.html">About</a>
+		         <a href="contact.html">Contact</a>
+		         <a href="FAQ.html">FAQ</a>
+			</div>
+			<div class="nav-actions">
+			    <div class="nav-icons">
+                     <button class="icon-btn" title="cart">
+				      <i class="fa fa-shopping-cart"></i>
+					  <span class="cart-badge">0</span>
+					</button>
+				    <button class="icon-btn" title="LogIn">
+				       <i class="fa fa-user"></i>
+					</button>
+			    </div>
+			</div>
+        </nav>
+	</header>
+    <div>
+        <h1>Checkout</h1>
+        <p>Fill in your details and complete your below</p>
+    </div>
+    <div class="check-out-wrapper">
+        <div class="form-panel">
+			<div class="form-section">
+				<div class="section-title">
+					<i class="fa fa-map-marker-alt"></i>Delivery details
+
+				</div>
+				<div class="row2">
+					<div class="field">
+						<label> First name</label>
+						<input type="text" id="first-name" placeholder="Tsotlhe">
+					</div>
+					<div class="field">
+						<label> Last name</label>
+						<input type="text" id="last-name" placeholder="Ditshane">
+
+					</div>
+
+				</div>
+				<div class="field">
+					<label>Phone Number</label>
+					<input type="tel" id="phone" placeholder="+267 7X XXX XXX">
+
+				</div>
+				<div class="field">
+					<label> Email address</label>
+					<input type="email" id="email" placeholder="you@gmail.com">
+
+				</div>
+				<div class="field">
+					<label>Street address</label>
+					<input type="text" id="address" placeholder="Plot 53665, Street name">
+
+				</div>
+				<div class="row 2">
+					<div class="field">
+						<label>City / Town</label>
+						<input type="text" id="city" placeholder="Gaborone">
+
+					</div>
+					<div class="field">
+                     <label>Region</label>
+					 <select id="region">
+						<option value="">Select region</option>
+						<option >South East</option>
+						<option>Kweneng</option>
+						<option>Kgatlheng</option>
+						<option>Central</option>
+						<option> North East</option>
+						<option>Ghanzi</option>
+						<option>Kgalagadi</option>
+                        <option>Southern</option>
+					 </select>
+					</div>
+
+				</div>
+
+			</div>
+
+			<div class="form-section">
+				<div class="section-title">
+					<i class="fa fa-credit-card">Payment method</i>
+
+				</div>
+				<div class="pay-tabs">
+					<button class="pay-tab active" onclick="switchPay('card', this)">
+						<i class="fa fa-credit-card"></i>Card
+					</button>
+					<button class="pay-tab" onclick="switchPay('cash', this)">
+                     <i class="fa fa-university"></i>EFT
+					</button>
+
+					<button class="pay-tab" onclick="switchPay('cash', this)">
+						<i class="fa fa-money-bill"></i>Cash on delivery
+
+					</button>
+
+				</div>
+
+				<div class="pay-content active" id="pay-card">
+					<div class="field">
+						<label> Card number</label>
+						<input type="text" id="card-num" placeholder="XXXX XXXX XXXX XXXX" maxlength="19">
+
+					</div>
+					<div class="field">
+						<label>Name on card</label>
+						<input type="text" id="card-name" placeholder="MR T S Ditshane">
+
+					</div>
+					<div class="row2">
+						<div class="field">
+							<label > Expiry date</label>
+							<input type="text" id="card-expiry" placeholder="MM/YY" maxlength="7">
+
+						</div>
+						<div class="field">
+							<label>CVV</label>
+							<input type="text" id="card-cvv" placeholder="..." maxlength="3">
+
+						</div>
+
+					</div>
+   
+				</div>
+
+				<!--Electronic payment field-->
+			    <div class="pay-content" id="pay-eft">
+                <div class="eft-box">
+                    <div class="eft-row">
+                        <span>Bank</span>
+                        <span>First National Bank</span>
+                    </div>
+                    <div class="eft-row">
+                        <span>Account name</span>
+                        <span>Cloud Cipher</span>
+                    </div>
+                    <div class="eft-row">
+                        <span>Account number</span>
+                        <span>XXXX XXXX XX</span>
+                    </div>
+                    <div class="eft-row">
+                        <span>Branch code</span>
+                        <span>280267</span>
+                    </div>
+                    <div class="eft-row">
+                        <span>Reference</span>
+                        <span>Your phone number</span>
+                    </div>
+                </div>
+                    <p class="eft-note">
+					   After transering, send your proof of payment via whatsapp or email. Your order will be processed once payment is confirmed.
+				    </p>
+				</div>
+			</div>
+        </div>
+
+	</div>
+
+	<!--order summary-->
+
+        <div class="summary-panel">
+            <div class="summary-title">
+              <i class="fa fa-bag-shopping"></i> Order summary
+            </div>
+ 
+        <div class="order-items" id="order-items">
+            <div class="empty-cart">
+                <i class="fa fa-shopping-cart"></i>
+                Your cart is empty
+            </div>
+        </div>
+ 
+        <hr class="summary-divider">
+ 
+        <div class="summary-row">
+            <span>Subtotal</span>
+            <span id="summary-subtotal">P0</span>
+        </div>
+        <div class="summary-row">
+            <span>Shipping</span>
+            <span class="free-tag" id="summary-shipping">Free</span>
+        </div>
+        <div class="summary-row">
+            <span>Items</span>
+			<span id="summary-count">0 items</span>
+        </div>
+		<hr class="summary-divider">
+
+		<div class="summary-row total">
+            <span>Total</span>
+			<span id="summary-total">P0</span>
+		</div>
+
+		<button class="place-order-btn" onclick="placeOrder()">Place Order &nbsp; <i class="fa fa-arrow-right"></i>
+		</button>
+
+		<p class="Secure-note">
+			<i class="fa fa-lock" style="font-size: 11px;"></i>
+		</p>
+		</div>
+		
+		<div class="success-overlay" id="success-overlay">
+    <div class="success-box">
+        <div class="success-icon"><i class="fa fa-check"></i></div>
+        <h2>Order placed!</h2>
+        <p>Thank you for shopping with Cloud Cipher. We'll be in touch shortly to confirm your order.</p>
+        <div class="order-num" id="order-num">Order #CC-0000</div>
+        <br>
+        <a href="index.html" class="success-btn">Back to home</a>
+    </div>
+</div>
+ 
+       <!--TOAST-->
+    <div class="toast" id="toast">
+       <i class="fa fa-circle-exclamation"></i>
+      <span id="toast-msg">Please fill in all fields.</span>
+    </div>
+ 
+     <script>
+    //---Load cart from localStorage---//
+    let cart = JSON.parse(localStorage.getItem('cc-cart') || '[]');
+ 
+    function renderSummary() {
+        const el = document.getElementById('order-items');
+        const subtotalEl = document.getElementById('summary-subtotal');
+        const totalEl = document.getElementById('summary-total');
+        const countEl = document.getElementById('summary-count');
+        const shippingEl = document.getElementById('summary-shipping');
+ 
+        if (cart.length === 0) {
+            el.innerHTML = `<div class="empty-cart"><i class="fa fa-shopping-cart"></i>Your cart is empty</div>`;
+            subtotalEl.textContent = 'P0';
+            totalEl.textContent = 'P0';
+            countEl.textContent = '0 items';
+            return;
+        }
+
+		el.innerHTML = cart.map(item => `
+            <div class="order-item">
+                <div class="item-thumb">
+                    <img src="${item.img}" alt="${item.name}"
+                         onerror="this.parentElement.innerHTML='<div class=item-thumb-placeholder>👕</div>'">
+                </div>
+                <div class="item-info">
+                    <div class="item-name">${item.name}</div>
+                    <div class="item-meta">${item.size} · ${item.color} · x${item.qty}</div>
+                </div>
+                <div class="item-qty-price">P${item.price * item.qty}</div>
+            </div>
+			`).join('');
+ 
+        const total = cart.reduce((s, i) => s + i.price * i.qty, 0);
+        const totalItems = cart.reduce((s, i) => s + i.qty, 0);
+        subtotalEl.textContent = 'P' + total;
+        totalEl.textContent = 'P' + total;
+        countEl.textContent = totalItems + (totalItems === 1 ? ' item' : ' items');
+        shippingEl.textContent = total >= 1000 ? 'Free' : 'P50';
+        if (total < 1000) totalEl.textContent = 'P' + (total + 50);
+    }
+	    //--Payment tab switch--//
+    function switchPay(method, btn) {
+        document.querySelectorAll('.pay-tab').forEach(t => t.classList.remove('active'));
+        document.querySelectorAll('.pay-content').forEach(c => c.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('pay-' + method).classList.add('active');
+    }
+ 
+    //-- Card number formatting --//
+    document.getElementById('card-num').addEventListener('input', function () {
+        let v = this.value.replace(/\D/g, '').substring(0, 16);
+        this.value = v.match(/.{1,4}/g)?.join(' ') || v;
+    });
+ 
+    document.getElementById('card-expiry').addEventListener('input', function () {
+        let v = this.value.replace(/\D/g, '').substring(0, 4);
+        if (v.length > 2) v = v.slice(0, 2) + ' / ' + v.slice(2);
+        this.value = v;
+    });
+
+	 //--Toast--//
+    function showToast(msg) {
+        const t = document.getElementById('toast');
+        document.getElementById('toast-msg').textContent = msg;
+        t.classList.add('show');
+        setTimeout(() => t.classList.remove('show'), 3000);
+    }
+ 
+    //--Place order--//
+    function placeOrder() {
+        const firstName = document.getElementById('first-name').value.trim();
+        const lastName  = document.getElementById('last-name').value.trim();
+        const phone     = document.getElementById('phone').value.trim();
+        const email     = document.getElementById('email').value.trim();
+        const address   = document.getElementById('address').value.trim();
+        const city      = document.getElementById('city').value.trim();
+ 
+        if (!firstName || !lastName) { showToast('Please enter your full name.'); return; }
+		if (!phone)   { showToast('Please enter your phone number.'); return; }
+        if (!email)   { showToast('Please enter your email address.'); return; }
+        if (!address) { showToast('Please enter your delivery address.'); return; }
+        if (!city)    { showToast('Please enter your city.'); return; }
+        if (cart.length === 0) { showToast('Your cart is empty.'); return; }
+ 
+        const activeTab = document.querySelector('.pay-tab.active').textContent.trim();
+        if (activeTab === 'Card') {
+            const cardNum  = document.getElementById('card-num').value.trim();
+            const cardName = document.getElementById('card-name').value.trim();
+            const expiry   = document.getElementById('card-expiry').value.trim();
+            const cvv      = document.getElementById('card-cvv').value.trim();
+            if (!cardNum || !cardName || !expiry || !cvv) {
+                showToast('Please fill in all card details.'); return;
+            }
+		}
+		 //--Generate order number--//
+        const orderNum = 'CC-' + Math.floor(1000 + Math.random() * 9000);
+        document.getElementById('order-num').textContent = 'Order #' + orderNum;
+ 
+        //--Clear cart--/
+        localStorage.setItem('cc-cart', '[]');
+        cart = [];
+ 
+        //--Show success--//
+        document.getElementById('success-overlay').classList.add('show');
+    }
+ 
+    //--Init--//
+    renderSummary(); 
+	</script>
+</body>
+</html>
