@@ -15,25 +15,21 @@
 	<header>
 		<nav class="nav-inner">
 			<a href="index.html" class="logo-area">
-				<img src="images/logo.png" alt="Cloud Cipher Logo" class="logo-img">
+				<img src="images/cloud_cipher_logo.svg" alt="Cloud Cipher logo" class="logo-img">
 			</a>
-            <div class="nav-links">            
-		         <a href="index.html" class="active">Home</a>
-		         <a href="shop.html">Shop/Product</a>
-		         <a href="about.html">About</a>
-		         <a href="contact.html">Contact</a>
-		         <a href="FAQ.html">FAQ</a>
-			</div>
-			<div class="nav-actions">
-			    <div class="nav-icons">
-                     <button class="icon-btn" title="cart">
-				      <i class="fa fa-shopping-cart"></i>
-					  <span class="cart-badge">0</span>
-					</button>
-				    <button class="icon-btn" title="LogIn">
-				       <i class="fa fa-user"></i>
-					</button>
-			    </div>
+			<button class="hamburger" onclick="toggleMenu()" id="hamburger">
+				<span></span>
+				<span></span>
+				<span></span>
+			</button>
+            <div class="nav-links" id="nav-links"> 
+				<ul>       
+		        <li><a href="index.html" class="active">Home</a></li>
+		         <li><a href="shop.html">Shop/Product</a></li>
+		         <li><a href="about.html">About</a></li>
+		         <li><a href="contact.html">Contact</a></li>
+		         <li><a href="FAQ.html">FAQ</a></li>
+			    </ul>   
 			</div>
         </nav>
 	</header>
